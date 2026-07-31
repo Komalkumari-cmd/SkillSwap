@@ -1,0 +1,135 @@
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.app-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0 1.25rem;
+  border-bottom: 1px solid rgba(21, 35, 58, 0.12);
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #0f172a;
+  background: #e2e8f0;
+  padding: 0.38rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+}
+
+.nav a.active {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.app-main {
+  padding: 1.25rem 0 2.5rem;
+}
+
+.app-footer {
+  border-top: 1px solid rgba(21, 35, 58, 0.12);
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: #334155;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dbe4f0;
+  border-radius: 14px;
+  padding: 1rem;
+  margin: 1rem 0;
+  box-shadow: 0 8px 20px rgba(11, 23, 45, 0.06);
+}
+
+.stack {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.doubt-card,
+.answer-card {
+  border: 1px solid #d7e2ee;
+  border-radius: 10px;
+  padding: 0.75rem;
+  background: #f8fbff;
+}
+
+.doubt-card.selected {
+  border-color: #0f172a;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 0.6rem 0.7rem;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.52rem 0.8rem;
+  background: #0f172a;
+  color: #f8fafc;
+  cursor: pointer;
+}
+
+.error-box {
+  color: #7f1d1d;
+  background: #fee2e2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+}
+
+@media (max-width: 768px) {
+  #root {
+    padding: 0 0.8rem;
+  }
+
+  .app-header {
+    align-items: flex-start;
+  }
+}
